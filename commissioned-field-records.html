@@ -112,6 +112,53 @@ img {
     color: var(--ink);
 }
 
+
+/* SELECTED DOCUMENTARY WORK */
+
+.documentary-gallery {
+    margin: 0;
+}
+
+.documentary-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.documentary-gallery figcaption {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 30px;
+    align-items: start;
+    padding: 18px 0 0;
+    margin-top: 16px;
+    border-top: 1px solid var(--rule);
+}
+
+.documentary-gallery-title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 25px;
+    line-height: 1.1;
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.documentary-gallery-credit {
+    max-width: 650px;
+    padding-top: 3px;
+    font-size: 10px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .documentary-gallery figcaption {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+
 /* HERO */
 
 .hero {
